@@ -1,0 +1,1 @@
+This repository contains my work for Assignment 8. The file included is python_module8assignment.py. In this assignment, I practiced foundational Python programming concepts as an introduction to the language.
